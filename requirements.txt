@@ -9,7 +9,8 @@ python-multipart>=0.0.9
 # Database
 sqlalchemy>=2.0
 psycopg[binary]>=3.2
-pwdlib[argon2]>=1.0
+# pwdlib[argon2]>=1.0
+pwdlib[argon2]>=0.2.1,<0.5
 python-jose[cryptography]>=1.8
 # python-multipart>=0.0.9
 slowapi>=0.1.0

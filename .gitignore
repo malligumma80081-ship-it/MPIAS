@@ -49,7 +49,7 @@ mlruns/
 mlartifacts/
 *.db
 .env
-.env.docker.example
+.env.docker
 .env
 .env.*
 !.env.example
