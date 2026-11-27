@@ -1,0 +1,12 @@
+{
+    "model_name": "ann",
+    "version": "ann-test-v1",
+    "model_path": "D:\\Temp\\pytest-of-user\\pytest-11\\test_save_model_metadata0\\model.bin",
+    "dataset_version": "synthetic-v1",
+    "metrics": {
+        "roc_auc": 0.8
+    },
+    "created_at": "2026-11-27T07:50:58.312846+00:00",
+    "purpose": "Research and educational evaluation",
+    "clinical_use_approved": false
+}

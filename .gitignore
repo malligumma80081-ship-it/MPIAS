@@ -1,0 +1,55 @@
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Model files
+trained_models/*
+*.pt
+*.pth
+*.onnx
+
+# Datasets
+datasets/*
+!datasets/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+*.sqlite3
+
+# Local uploaded documents and indexed reference PDFs
+private_uploads/
+vector_db/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# mlops
+mlruns/
+mlartifacts/
+*.db
+.env
+.env.docker.example
+.env
+.env.*
+!.env.example

@@ -1,0 +1,11 @@
+{
+    "exact_entity_precision": 1.0,
+    "exact_entity_recall": 1.0,
+    "exact_entity_f1": 1.0,
+    "evaluation_samples": 4,
+    "entity_types": [
+        "SYMPTOM",
+        "DISEASE",
+        "MEDICATION"
+    ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What was the duration of the fictional programme?",
+    "source_name": "YOUR_UPLOADED_DOCUMENT.pdf",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question": "How many participants completed the follow-up?",
+    "source_name": "YOUR_UPLOADED_DOCUMENT.pdf",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question": "What fasting glucose values were reported?",
+    "source_name": "YOUR_UPLOADED_DOCUMENT.pdf",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question": "What were the limitations of the document?",
+    "source_name": "YOUR_UPLOADED_DOCUMENT.pdf",
+    "relevant_chunk_ids": []
+  }
+]
